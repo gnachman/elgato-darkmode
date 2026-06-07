@@ -1,0 +1,36 @@
+{
+  "Actions": [
+    {
+      "Icon": "images/key-darkmode-inactive",
+      "Name": "Toggle Light/Dark Mode",
+      "Tooltip": "Toggle the macOS system appearance between light and dark.",
+      "States": [
+        {
+          "Image": "images/key-darkmode-inactive"
+        }
+      ],
+      "UUID": "com.themcnachmans.streamdeck.darkmode"
+    }
+  ],
+  "Author": "George Nachman",
+  "CodePath": "plugin.js",
+  "Nodejs": {
+    "Version": "20"
+  },
+  "Description": "Toggle the macOS system appearance between light and dark.",
+  "Icon": "images/key-darkmode-active",
+  "Name": "Toggle Light/Dark Mode",
+  "Category": "Toggle Light/Dark Mode",
+  "CategoryIcon": "images/key-darkmode-active",
+  "Version": "2.0",
+  "SDKVersion": 2,
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "6.0"
+  }
+}
